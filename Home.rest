@@ -189,24 +189,68 @@ Handschrift einen Datensatz.
 Die Datenbank wird auch von Lesarten bereinigt, die nur für den
 Nestle-Aland, aber nicht für die CBGM relevant sind. Das sind
 z.B. alle Passagen die nur eine Lesart aufweisen (2/3 (!) des NT),
-alle Korrekturen, die nicht von der ersten Hand stammen,
-Lesarten die auf orthographische Fehler zurückgehen.
+alle Korrekturen, die nicht von der ersten Hand stammen
+und Lesarten die auf orthographische Fehler oder unterschiedliche 
+orthographische Konventionen zurückgehen.
 
 
-Hände
------
+Abkürzungen, Suffixe
+--------------------
 
-Bezeichnung der Hände. Wird in der Datenbank auch an das Siglum der Hs angehängt.
+Gebräuchliche Abkürzungen, Symbole, Suffixe. Werden in der Datenbank in einigen Feldern 
+benützt aber auch auch an das Siglum der Hs angehängt.
 
-- \(*)  Erste Hand
+\*  
+  Erste Hand
 
-- \(C*) Von erster Hand korrigiert
+C* 
+  Von erster Hand korrigiert
 
-- \(C1) Erster Korrektor (Korrektoren der ersten Stunde)
+C1
+  Erster Korrektor (Korrektoren der ersten Stunde)
 
-- \(C2) Zweiter Korrektor (Korrektoren aus späteren Jahrhunderten)
+C2
+  Zweiter Korrektor (Korrektoren aus späteren Jahrhunderten)
 
-- \(C)  Korrektor (Korrektor aus ungewisser Epoche)
+C
+  Korrektor (Korrektor aus ungewisser Epoche)
 
-- \(s)  Supplement (Späterer Nachtrag fehlender Stellen.
+s, s1, s2
+  Supplement (Späterer Nachtrag fehlender Stellen.
   Kann nicht die Authorität der Hs beanspruchen.)
+
+V
+  ut videtur, augenscheinlich. Unsichere Lesung.
+
+Instead of letters denoting variants:
+
+zv 
+  there is an illegible addition in the manuscript(s) cited which
+  makes it impossible to ascribe it to a known variant.
+
+zw 
+  what remains of the text of the manuscript(s) cited would allow
+  reconstruction in agreement with two or more different variants
+
+zz
+  while at least one letter is extant in the manuscript(s) cited,
+  the reading is too lacunose to be identified
+
+After letters denoting variants:
+
+f 
+  Fehler (scribal error)
+
+o 
+  orthographicum (orthographical difference)
+
+In variants:
+
+lac 
+  Fehlendes Substrat (lacuna)
+
+vac
+  Fehlendes Substrat (vacat)
+
+om  
+  Fehlender Text (omissio)
