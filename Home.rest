@@ -201,7 +201,7 @@ Gebräuchliche Abkürzungen, Symbole, Suffixe. Werden in der Datenbank in einige
 benützt aber auch auch an das Siglum der Hs angehängt.
 
 \*  
-  Erste Hand
+  Erste, ursprüngliche Hand
 
 C* 
   Von erster Hand korrigiert
@@ -215,12 +215,19 @@ C2
 C
   Korrektor (Korrektor aus ungewisser Epoche)
 
-s, s1, s2
-  Supplement (Späterer Nachtrag fehlender Stellen.
-  Kann nicht die Authorität der Hs beanspruchen.)
+L1, L2 ???
+  Verschiedene Lesungen in einem Lektionar.
 
-V
-  ut videtur, augenscheinlich. Unsichere Lesung.
+T1, T2 ???
+  Verschiedene Lesungen in einem Kommentar.
+
+s, s1, s2
+  (supplement) Nachträgliche Ergänzung verlorener Stellen.
+  Sie können nicht die Authorität der jeweiligen Hs beanspruchen.
+
+V, vid
+  (ut videtur) augenscheinlich. Unsichere aber höchst wahrscheinliche 
+  Lesung.
 
 Instead of letters denoting variants:
 
