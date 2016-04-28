@@ -3,8 +3,11 @@ Projektbeschreibung
 
 Partner: Institut für neutestamentliche Textforschung, Münster
 
-Umsetzung der CBGM (Coherence-based genealogical method) auf Datenbankebene (mysql)
-WeiterEntwicklung eines Web-Frontends
+Ziele:
+
+ - Umsetzung der CBGM (Coherence-based genealogical method) auf Datenbankebene (mysql)
+
+ - WeiterEntwicklung eines Web-Frontends
 
 Hintergrundwissen
 =================
@@ -14,23 +17,23 @@ Das Neue Testament
 
 Es besteht aus:
 
-  - (e) Evangelien
+  - \(e) Evangelien
 
     - (Mk) Markus
 
     - (Mt) Matthäus
 
-    - (L)  Lukas
+    - \(L)  Lukas
 
-    - (J)  Johannes
+    - \(J)  Johannes
 
-  - (a) Apostolos
+  - \(a) Apostolos
 
     - (act)  Apostelgeschichte
 
     - (cath) Katholische Briefe
 
-  - (p) Paulusbriefe (14 Briefe)
+  - \(p) Paulusbriefe (14 Briefe)
 
   - (r = revelatio) Offenbarung des Johannes
 
@@ -77,7 +80,7 @@ Papyri
 Früheste Überlieferungen.  Dem Originaltext am nächsten.
 
 Ab Jahr 125.  Meist nur fragmentarisch.  Hat sich nur im Wüstenklima
-erhalten. Bezeichnung: '𝔓' gefolgt von hochgestellter Zahl. (z.B. 𝔓⁵²)
+erhalten. Bezeichnung: '𝔓' gefolgt von hochgestellter Zahl. (z.B. 𝔓\ :sup:`52`)
 
 Maiuskeln
 ~~~~~~~~~
@@ -197,15 +200,15 @@ Hände
 
 Bezeichnung der Hände. Wird in der Datenbank auch an das Siglum der Hs angehängt.
 
-  - (*)  Erste Hand
+  - \(*)  Erste Hand
 
-  - (C*) Von erster Hand korrigiert
+  - \(C*) Von erster Hand korrigiert
 
-  - (C1) Erster Korrektor (Korrektoren der ersten Stunde)
+  - \(C1) Erster Korrektor (Korrektoren der ersten Stunde)
 
-  - (C2) Zweiter Korrektor (Korrektoren aus späteren Jahrhunderten)
+  - \(C2) Zweiter Korrektor (Korrektoren aus späteren Jahrhunderten)
 
-  - (C)  Korrektor (Korrektor aus ungewisser Epoche)
+  - \(C)  Korrektor (Korrektor aus ungewisser Epoche)
 
-  - (s)  Supplement (Späterer Nachtrag fehlender Stellen.
+  - \(s)  Supplement (Späterer Nachtrag fehlender Stellen.
     Kann nicht die Authorität der Hs beanspruchen.)
