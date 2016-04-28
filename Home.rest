@@ -110,13 +110,13 @@ Minuskeln
 
 Ab dem 9. Jahrhundert. Auf Pergament oder Papier. Bezeichnung: Zahl.  Die
 allermeisten davon enthalten den byzantinischen Text und sind für uns
-uninteressant.
+uninteressant, aber einige wenige sind dem Originaltext sehr nahe.
 
 Lektionare
 ~~~~~~~~~~
 
 Bibeltexte, angeordnet in der Reihenfolge in der sie im Kirchenjahr gelesen
-wurden. Bezeichnung: 'l' gefolgt von Zahl.
+wurden. Bezeichnung: 'ℓ' gefolgt von Zahl (z.B. ℓ1178).
 
 Übersetzungen (Versionen)
 ~~~~~~~~~~~~~~~~~~~~~~~~
