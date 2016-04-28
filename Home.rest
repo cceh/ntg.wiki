@@ -5,9 +5,9 @@ Partner: Institut für neutestamentliche Textforschung, Münster
 
 Ziele:
 
- - Umsetzung der CBGM (Coherence-based genealogical method) auf Datenbankebene (mysql)
+- Umsetzung der CBGM (Coherence-based genealogical method) auf Datenbankebene (mysql)
 
- - WeiterEntwicklung eines Web-Frontends
+- WeiterEntwicklung eines Web-Frontends
 
 Hintergrundwissen
 =================
@@ -17,25 +17,25 @@ Das Neue Testament
 
 Es besteht aus:
 
-  - \(e) Evangelien
+- \(e) Evangelien
 
-    - (Mk) Markus
+  - (Mk) Markus
 
-    - (Mt) Matthäus
+  - (Mt) Matthäus
 
-    - \(L)  Lukas
+  - \(L)  Lukas
 
-    - \(J)  Johannes
+  - \(J)  Johannes
 
-  - \(a) Apostolos
+- \(a) Apostolos
 
-    - (act)  Apostelgeschichte
+  - (act)  Apostelgeschichte
 
-    - (cath) Katholische Briefe
+  - (cath) Katholische Briefe
 
-  - \(p) Paulusbriefe (14 Briefe)
+- \(p) Paulusbriefe (14 Briefe)
 
-  - (r = revelatio) Offenbarung des Johannes
+- (r = revelatio) Offenbarung des Johannes
 
 
 Editionen
@@ -94,16 +94,15 @@ lateinische, griechische und hebräische Großbuchstaben)
 
 Wichtige Maiuskeln:
 
-  - 01 (א) Codex Sinaiticus eapr IV
+- 01 (א) Codex Sinaiticus eapr IV
 
-  - 02 (A) Codex Alexandrinus eapr† V
+- 02 (A) Codex Alexandrinus eapr† V
 
-  - 03 (B) Codex Vaticanus eap† IV
+- 03 (B) Codex Vaticanus eap† IV
 
-  - 04 (C) Codex Ephraemi Syri rescriptus eapr† V
+- 04 (C) Codex Ephraemi Syri rescriptus eapr† V
 
-  - 05 (D) Codex Bezae Cantabrigiensis ea†
-
+- 05 (D) Codex Bezae Cantabrigiensis ea†
 
 
 Minuskeln
@@ -129,7 +128,6 @@ Text als Vorlage benützt haben.  Wörtliche Übersetzungen sind
 wertvoller als idiomatische.
 
 
-
 Zitate bei den Kirchenvätern
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -146,12 +144,12 @@ höheren Wert.
 Textformen (Texttypen)
 ----------------------
 
-  - Alexandrinischer Text
+- Alexandrinischer Text
 
-  - Byzantinischer Text (Koine, Mehrheitstext)
+- Byzantinischer Text (Koine, Mehrheitstext)
 
-  - Westlicher Text (D-Text) Textgruppe, die in wesentlichen aus dem D
-    Manuskript entstanden ist.
+- Westlicher Text (D-Text) Textgruppe, die in wesentlichen aus dem D
+  Manuskript entstanden ist.
 
 Der byzantinische Text ist am weitesten verbreitet.  (Offizieller
 Text.)  Durch seine Geläufigkeit bei den Schreibern wurden alte
@@ -200,15 +198,15 @@ Hände
 
 Bezeichnung der Hände. Wird in der Datenbank auch an das Siglum der Hs angehängt.
 
-  - \(*)  Erste Hand
+- \(*)  Erste Hand
 
-  - \(C*) Von erster Hand korrigiert
+- \(C*) Von erster Hand korrigiert
 
-  - \(C1) Erster Korrektor (Korrektoren der ersten Stunde)
+- \(C1) Erster Korrektor (Korrektoren der ersten Stunde)
 
-  - \(C2) Zweiter Korrektor (Korrektoren aus späteren Jahrhunderten)
+- \(C2) Zweiter Korrektor (Korrektoren aus späteren Jahrhunderten)
 
-  - \(C)  Korrektor (Korrektor aus ungewisser Epoche)
+- \(C)  Korrektor (Korrektor aus ungewisser Epoche)
 
-  - \(s)  Supplement (Späterer Nachtrag fehlender Stellen.
-    Kann nicht die Authorität der Hs beanspruchen.)
+- \(s)  Supplement (Späterer Nachtrag fehlender Stellen.
+  Kann nicht die Authorität der Hs beanspruchen.)
